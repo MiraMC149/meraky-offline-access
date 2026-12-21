@@ -1,0 +1,27 @@
+name: offline_tasks
+description: Session 4 - persist data offline the right way.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  http: ^1.2.0
+
+  # One package per kind of data:
+  shared_preferences: ^2.5.3 # settings and flags
+  flutter_secure_storage: ^11.0.0 # secrets
+  hive_ce_flutter: ^2.4.0 # lists and cache (our ONE structured store)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
